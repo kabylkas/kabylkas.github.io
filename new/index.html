@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nursultan Kabylkas: Teacher, Engineer, Researcher">
+    <meta name="description" content="Nursultan Kabylkas: engineer, founder of Texer.ai and educator. Building chips, and the engineers who build them.">
     <meta name="author" content="Nursultan Kabylkas">
     <link rel="shortcut icon" href="favicon.ico">
     <!-- Google Font -->
@@ -17,6 +17,23 @@
     <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
     <!-- Theme CSS -->
     <link id="theme-style" rel="stylesheet" href="assets/css/orbit-1.css">
+    <style>
+        .main-wrapper .time, .main-wrapper .company {color:#6b7f99}
+        .sidebar-wrapper .tagline, .sidebar-wrapper .education-container .meta, .sidebar-wrapper .education-container .time, .sidebar-wrapper .languages-container .lang-desc, .sidebar-wrapper .interests-container .lang-desc {color:rgba(255,255,255,.85)}
+        .main-wrapper .meta{margin-bottom:10px}
+        .education-section .upper-row{margin-bottom:8px}
+        @media (max-width:767.98px){
+            .sidebar-wrapper .profile{width:140px;height:auto}
+            .wrapper{display:flex;flex-direction:column}
+            .sidebar-wrapper{display:contents}
+            .main-wrapper{order:1}
+            .education-container,.languages-container,.interests-container{order:2}
+            .sidebar-wrapper .contact-list li{margin-bottom:4px}
+            .sidebar-wrapper .contact-list li a{display:inline-block;padding:10px 0}
+            .projects-section .details a{display:inline;padding:12px 0}
+            .main-wrapper .section:last-child{margin-bottom:0}
+        }
+    </style>
 </head>
 
 <body>
@@ -25,12 +42,13 @@
             <div class="profile-container">
                 <img class="profile" width="90%" src="assets/images/profile.png" alt="" />
                 <h1 class="name">Nursultan Kabylkas</h1>
-                <h3 class="tagline">Teacher, Engineer, Researcher</h3>
+                <h3 class="tagline">Engineer, Founder, Educator</h3>
             </div><!--//profile-container-->
             <div class="contact-container container-block">
                 <ul class="list-unstyled contact-list">
                     <li class="email"><i class="fa-solid fa-envelope"></i><a href="mailto:kabylkas@gmail.com">kabylkas@gmail.com</a></li>
                     <li class="website"><i class="fa-solid fa-globe"></i><a href="https://texer.ai" target="_blank">https://texer.ai</a></li>
+                    <li class="book"><i class="fa-solid fa-book"></i><a href="../136stickynotes/">My book</a></li>
                     <li class="instagram"><i class="fa-brands fa-instagram"></i><a href="https://instagram.com/kabylkas" target="_blank">@kabylkas</a></li>
                     <li class="github"><i class="fa-brands fa-github"></i><a href="https://github.com/kabylkas" target="_blank">github.com/kabylkas</a></li>
                 </ul>
@@ -57,12 +75,19 @@
                     <li>Turkish <span class="lang-desc">(Intermediate)</span></li>
                 </ul>
             </div><!--//interests-->
+            <div class="interests-container container-block">
+                <h2 class="container-block-title">Interests</h2>
+                <ul class="list-unstyled interests-list">
+                    <li>Movies</li>
+                    <li>Screenwriting <span class="lang-desc">(dreaming of seeing my own screenplay produced)</span></li>
+                </ul>
+            </div><!--//interests-->
         </div><!--//sidebar-wrapper-->
         <div class="main-wrapper">
             <section class="section summary-section">
                 <h2 class="section-title">➡️ Profile</h2>
                 <div class="summary">
-                    <p>I’m driven by building tools that push the state of the art while solving real, hard problems. My focus is on creating practical, cutting-edge systems that make complex work more efficient, reliable, and scalable. By turning advanced ideas into tools people actually use, I aim to make a lasting impact on how technology is built and advanced.</p>
+                    <p>I build hardware and the people who build it. I am the founder of <a href="https://texer.ai" target="_blank">Texer.ai</a>, where we design programmable silicon for edge AI, and I have spent years teaching engineers to design and verify processors, from the university classroom to a free bootcamp where students fabricate their own CPUs.</p>
                 </div><!--//summary-->
             </section><!--//section-->
 
@@ -71,13 +96,13 @@
                 <div class="item">
                     <div class="meta">
                         <div class="upper-row">
-                            <h3 class="job-title">Founder & independent Researcher</h3>
+                            <h3 class="job-title">Founder, Texer.ai</h3>
                             <div class="time">2026 – Present</div>
                         </div><!--//upper-row-->
                     </div><!--//meta-->
                     <div class="details">
                         <p>
-                            After several years in industry, I decided to step away from corporate roles to focus fully on pushing new tools, independent research and teaching.
+                            After several years in industry, I left corporate roles to build <a href="https://texer.ai" target="_blank">Texer.ai</a>: a programmable compute fabric for edge AI and signal processing, efficient enough to live inside cameras, microphones and machines, and flexible enough to run any workload. Alongside the company, I teach, because growing our own engineers is part of how we build it.
                         </p>
                     </div><!--//details-->
                 </div><!--//item-->
@@ -98,10 +123,10 @@
                             I also develop and maintain the AMD GPU IsaDecoder API, a C++ library that enables efficient parsing of these XML specifications and decoding of individual instructions as well as entire shaders. The tool supports multiple AMD architectures, including CDNA™ 3, CDNA™ 2, RDNA™ 3, and RDNA™ 2, and provides developers with a practical and scalable way to analyze and interact with GPU ISAs.
                         </p>
                         <p>
-                            This work is open source. You can explore the project on GPUOpen
-                            <a href="https://gpuopen.com/machine-readable-isa/">https://gpuopen.com/machine-readable-isa/</a>
-                            and on GitHub
-                            <a href="https://github.com/GPUOpen-Tools/isa_spec_manager">https://github.com/GPUOpen-Tools/isa_spec_manager</a>.
+                            This work is open source. You can explore the project on
+                            <a href="https://gpuopen.com/machine-readable-isa/">GPUOpen</a>
+                            and on
+                            <a href="https://github.com/GPUOpen-Tools/isa_spec_manager">GitHub</a>.
                         </p>
                     </div><!--//details-->
                 </div><!--//item-->
@@ -127,7 +152,6 @@
                         </p>
                     </div><!--//details-->
                 </div><!--//item-->
-            </section><!--//section-->
             <div class="item">
                 <div class="meta">
                     <div class="upper-row">
@@ -141,6 +165,59 @@
                     <p>In 2018, as a Performance Modeling Intern, I maintained and added features to a thousand-core cycle-accurate C++ architectural simulator, studying trade-offs and exploring design space to improve simulation accuracy and performance insights.</p>
                 </div><!--//details-->
             </div><!--//item-->
+            </section><!--//section-->
+
+            <section class="section book-section">
+                <h2 class="section-title">➡️ Book</h2>
+                <div class="item" style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap">
+                    <a href="../136stickynotes/" style="flex:0 0 auto"><img src="../136stickynotes/cover.jpg" alt="Cover of The Night of 136 Sticky Notes" width="120" style="width:120px;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.25)"></a>
+                    <div style="flex:1 1 260px">
+                        <h3 class="job-title" style="margin-top:0">The Night of 136 Sticky Notes</h3>
+                        <div class="company" style="margin-bottom:10px">Empty Your Head, Build a Flow, and Take Back Your Life with Kaizen Planning and AI · 2026</div>
+                        <p>One night during my PhD, buried under research, teaching, summer jobs and a young family, I wrote everything in my head onto sticky notes. There were 136 of them, and afterwards my head was quiet for the first time in two years. This book is the planning system I built from that night and tested for years after.</p>
+                        <p><a href="https://www.amazon.com/dp/B0HVZLJGW8/" target="_blank"><strong>Paperback on Amazon</strong></a> · <a href="../136stickynotes/">Read about the book</a></p>
+                    </div>
+                </div><!--//item-->
+            </section><!--//section-->
+
+            <section class="section education-section">
+                <h2 class="section-title">➡️ Education in the Age of AI</h2>
+                <div class="item">
+                    <div class="meta">
+                        <div class="upper-row">
+                            <h3 class="job-title">The problem</h3>
+                        </div><!--//upper-row-->
+                    </div><!--//meta-->
+                    <div class="details">
+                        <p>A student can now hand almost any assignment to a chatbot and get a working answer without doing the thinking. The answer gets submitted, but the skill never forms. Research is starting to show the cost: in a study of nearly a thousand high school students, those who practised math with ChatGPT scored 17% lower on the exam than those who practised without it (<a href="https://doi.org/10.1073/pnas.2422633122" target="_blank">PNAS, 2025</a>). For hardware, where real expertise takes years of hands-on work, that gap is a serious threat to the next generation of engineers.</p>
+                    </div><!--//details-->
+                </div><!--//item-->
+                <div class="item">
+                    <div class="meta">
+                        <div class="upper-row">
+                            <h3 class="job-title">Why companies have to be involved</h3>
+                        </div><!--//upper-row-->
+                    </div><!--//meta-->
+                    <div class="details">
+                        <p>Companies that depend on engineers cannot just wait at the end of the pipeline and complain about who comes out. They know which skills matter, they have real problems to practise on, and they have the most to lose. I think every serious engineering company should take part in teaching, not only in hiring.</p>
+                    </div><!--//details-->
+                </div><!--//item-->
+                <div class="item">
+                    <div class="meta">
+                        <div class="upper-row">
+                            <h3 class="job-title">How we do it at Texer.ai: we grow our own engineers</h3>
+                        </div><!--//upper-row-->
+                    </div><!--//meta-->
+                    <div class="details">
+                        <p>I would rather raise engineers than compete for them. Our courses are the front door to the company: people learn by building real processors, we see how they think and work, and the strongest go on to internships with us. Education is the central piece of how Texer.ai grows, and the place where my work as an educator and as an entrepreneur meet.</p>
+                        <ul>
+                            <li><a href="../mdv101/"><strong>MDV101: Microprocessor Design &amp; Verification</strong></a>: a course that takes learners from logic gates to a working processor in Verilog, with modern verification methods.</li>
+                            <li><a href="https://chipdesignbootcamp.app" target="_blank"><strong>Chip Design Bootcamp</strong></a>: free and selective. Participants architect their own RISC-V processor, from a single switch to a layout, either in person in Astana as a cohort or on their own online with the same material.</li>
+                        </ul>
+                    </div><!--//details-->
+                </div><!--//item-->
+            </section><!--//section-->
+
             <section class="section projects-section">
                 <h2 class="section-title">➡️ Publications</h2>
                 <div class="details">
@@ -215,7 +292,6 @@
     <footer class="footer">
         <div class="text-center">
             <p class="mb-0">Copyright © 2024-2026 Nursultan Kabylkas. All rights reserved.</p>
-            <p class="mb-0">Last updated: Feb 6, 2026</p>
             <!--/* This template is free as long as you keep the footer attribution link. If you'd like to use the template without the attribution link, you can buy the commercial license via our website: themes.3rdwavemedia.com Thank you for your support. :) */-->
             <!-- <p style="font-size: xx-small;">Designed by <a href="http://themes.3rdwavemedia.com" target="_blank">Xiaoying Riley</a> for developers</small>-->
         </div><!--//container-->

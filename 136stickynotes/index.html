@@ -3,40 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Empty your head, build a flow, and take back your life with Kaizen planning. A book by Nursultan Kabylkas.">
+<title>The Night of 136 Sticky Notes, by Nursultan Kabylkas</title>
+<meta name="description" content="One evening, one pad of sticky notes, and a quiet head. A Kaizen and Kanban planning system for overloaded people, tested through a PhD, a classroom and a young family. Paperback on Amazon.">
+<link rel="canonical" href="https://kabylkas.github.io/136stickynotes/">
 <meta property="og:title" content="The Night of 136 Sticky Notes">
-<meta property="og:description" content="Empty your head, build a flow, and take back your life with Kaizen planning. A book by Nursultan Kabylkas.">
+<meta property="og:description" content="Your head is a browser with two hundred tabs open, every one of them playing sound. Empty it in one evening, then keep it empty. Paperback on Amazon.">
 <meta property="og:type" content="book">
+<meta property="og:url" content="https://kabylkas.github.io/136stickynotes/">
+<meta property="og:image" content="https://kabylkas.github.io/136stickynotes/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="book:isbn" content="9798152199031">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-  /* No safe-area padding on :root: the page's own dark bands bleed under the
-     notch instead, and the hero and footer add the insets to their padding. */
-  :root{color-scheme:light}
-  body{margin:0}
-  img{max-width:100%}
-  [hidden]{display:none!important}
-</style>
-<title>The Night of 136 Sticky Notes</title>
+<meta name="twitter:image" content="https://kabylkas.github.io/136stickynotes/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Book","name":"The Night of 136 Sticky Notes","alternateName":"Empty Your Head, Build a Flow, and Take Back Your Life with Kaizen Planning and AI","author":{"@type":"Person","name":"Nursultan Kabylkas"},"editor":{"@type":"Person","name":"Arailym Bagauova"},"isbn":"9798152199031","bookFormat":"https://schema.org/Paperback","numberOfPages":180,"datePublished":"2026-12-13","inLanguage":"en","image":"https://kabylkas.github.io/136stickynotes/cover.jpg","url":"https://www.amazon.com/dp/B0HVZLJGW8/"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Lato:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Caveat:wght@500;600&display=swap">
+<link rel="preload" as="image" href="cover.jpg">
 
 <style>
-  /* Single committed visual world: a windowless lab at 1:04 AM, and the paper wall in it.
+  /* One committed visual world: a windowless lab at 1:04 AM, and the paper wall in it.
      Every color is painted explicitly so the page holds on any host ground. */
   :root{
+    color-scheme:light;
     --ink:#10141a;
     --ink-2:#181e27;
     --ink-deep:#0a0d12;
     --ink-line:#2b3441;      /* decorative only */
     --ink-edge:#56616e;      /* anything that must actually read on ink */
     --on-ink:#f0ece4;
-    --on-ink-dim:#97a3b2;
+    --on-ink-dim:#a3aebb;
 
     --paper:#e9e6de;
     --paper-2:#d8d3c6;
     --card:#fbfaf7;
     --text:#191c21;
-    --text-dim:#535a64;
+    --text-dim:#4d545e;
     --rule:#c9c4b8;
 
     /* the five areas, in sticky-note stock */
@@ -53,18 +58,20 @@
     --read:66ch;
   }
 
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{
+    margin:0;
     background:var(--paper);
     color:var(--text);
     font-family:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
     font-size:17px;
     line-height:1.65;
-    margin:0;
   }
   *{box-sizing:border-box}
+  img{max-width:100%;display:block}
   h1,h2,h3{font-family:"Fraunces","Iowan Old Style",Georgia,serif;font-weight:600;text-wrap:balance;margin:0;line-height:1.12}
   p{margin:0}
+  p,li{text-wrap:pretty}
   a{color:inherit}
   [hidden]{display:none!important}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -79,81 +86,78 @@
   .band-deep{background:var(--ink);color:var(--on-ink)}
   .band-alt{background:var(--paper-2)}
 
-  .eyebrow{font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dim)}
-  .band-deep .eyebrow{color:var(--on-ink-dim)}
+  .eyebrow{display:block;font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dim)}
+  .band-deep .eyebrow,.hero .eyebrow{color:var(--on-ink-dim)}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:"Lato",sans-serif;font-weight:900;font-size:16px;letter-spacing:.02em;line-height:1.2;
+    padding:16px 28px;border-radius:2px;text-decoration:none;cursor:pointer;
+    background:var(--cta);color:#191c21;border:1px solid var(--cta);
+    transition:transform .12s ease,background .12s ease;
+  }
+  .btn:hover{background:var(--cta-press);transform:translateY(-1px)}
+  .btn:active{transform:translateY(0)}
+  .btn .arr{font-size:18px;line-height:1}
+  .btn-ghost{background:transparent;color:var(--on-ink);border:1px solid var(--on-ink-dim);font-weight:700}
+  .btn-ghost:hover{background:var(--ink-2);border-color:var(--on-ink)}
+  .btn-ink{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+  .btn-ink:hover{background:var(--ink-2)}
+  a:focus-visible,button:focus-visible,summary:focus-visible{
+    outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #10141a;border-radius:2px;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 
   /* ---------- hero ---------- */
   .hero{background:var(--ink);color:var(--on-ink);
-    padding-block:calc(clamp(40px,5vw,68px) + env(safe-area-inset-top,0px)) clamp(56px,7vw,92px);
+    padding-block:calc(clamp(28px,3.5vw,48px) + env(safe-area-inset-top,0px)) clamp(56px,7vw,92px);
     position:relative;overflow:hidden}
   .hero::after{ /* the one fluorescent tube still on */
     content:"";position:absolute;inset:-30% 40% 55% -20%;
     background:radial-gradient(60% 60% at 40% 50%,rgba(242,206,85,.10),rgba(242,206,85,0) 70%);
     pointer-events:none;
   }
-  .hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(30px,4vw,56px);align-items:center;position:relative;z-index:1}
-  h1{font-size:clamp(36px,6.2vw,66px);letter-spacing:-.015em;color:var(--on-ink)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(30px,4vw,60px);align-items:center;position:relative;z-index:1}
+  .status{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--n-work)}
+  .status::before{content:"";width:9px;height:9px;background:var(--n-work);transform:rotate(-6deg)}
+  h1{font-size:clamp(38px,6.2vw,66px);letter-spacing:-.015em;color:var(--on-ink);margin-top:12px}
   h1 .count{color:var(--n-work);font-style:italic}
+  .subtitle{font-size:clamp(16px,1.9vw,18.5px);color:var(--on-ink-dim);margin-top:12px;max-width:44ch;line-height:1.45}
+  .promise{font-size:16px;font-weight:700;color:var(--n-work);margin-top:14px}
+  .mini-cover{display:none}
+  .ex-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 26px}
+  .ex-notes .note{width:auto;min-height:92px;font-size:17px;box-shadow:0 6px 12px rgba(0,0,0,.16)}
+  @media (max-width:560px){.ex-notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .excerpt p.gap{text-align:center;color:var(--text-dim);margin:4px 0 16px}
   .hero-pull{
     font-family:"EB Garamond",Georgia,serif;font-style:italic;
-    font-size:clamp(19px,2.4vw,23px);line-height:1.4;color:var(--on-ink);
-    margin-top:20px;padding-left:16px;border-left:2px solid var(--n-work);max-width:32ch;
+    font-size:clamp(20px,2.5vw,24px);line-height:1.4;color:var(--on-ink);
+    margin-top:18px;padding-left:16px;border-left:2px solid var(--n-work);max-width:40ch;
   }
-  .deck{font-size:17px;color:var(--on-ink-dim);margin-top:20px;max-width:48ch;line-height:1.55}
-  .byline{margin-top:22px;font-size:15px;font-weight:900;color:var(--on-ink)}
-  .byline span{display:block;font-size:13.5px;color:var(--on-ink-dim);font-weight:400;margin-top:3px}
+  .deck{font-size:17px;color:var(--on-ink-dim);margin-top:14px;max-width:56ch;line-height:1.6}
+  .deck b{color:var(--on-ink);font-weight:700}
+  .hero .cta-row{margin-top:22px}
+  .hero .meta + .hero-pull{margin-top:30px}
+  .meta{font-size:13.5px;color:var(--on-ink-dim);margin-top:16px;letter-spacing:.01em}
+  .meta span+span::before{content:"·";margin:0 9px;color:var(--ink-edge)}
 
-  .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
-  .btn{
-    display:inline-block;font-family:"Lato",sans-serif;font-weight:900;font-size:15px;letter-spacing:.02em;
-    padding:15px 26px;border-radius:2px;text-decoration:none;cursor:pointer;
-    background:var(--cta);color:#191c21;border:1px solid var(--cta);
-    transition:transform .12s ease,background .12s ease;
+  .cover-scene{display:flex;flex-direction:column;align-items:center;gap:26px}
+  .cover-link{display:block;perspective:1600px;text-decoration:none}
+  .cover{
+    width:clamp(220px,25vw,300px);aspect-ratio:2/3;height:auto;
+    transform:rotateY(-12deg) rotateZ(-1deg);transform-origin:left center;
+    box-shadow:-2px 0 0 rgba(255,255,255,.06),0 36px 70px rgba(0,0,0,.65),0 6px 14px rgba(0,0,0,.45);
+    border-radius:1px 3px 3px 1px;
+    outline:1px solid rgba(255,255,255,.09);outline-offset:-1px;
+    transition:transform .3s ease;
   }
-  .btn:hover{background:var(--cta-press);transform:translateY(-1px)}
-  .btn:active{transform:translateY(0)}
-  .btn-ghost{background:transparent;color:var(--on-ink);border:1px solid var(--on-ink-dim);font-weight:700}
-  .btn-ghost:hover{background:var(--ink-2);border-color:var(--on-ink)}
-  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
-    outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #10141a;border-radius:2px;
-  }
-  .fineprint{font-size:13.5px;color:var(--on-ink-dim);margin-top:16px;max-width:48ch}
-  .fineprint b{color:var(--n-work);font-weight:900;letter-spacing:.04em}
-
-  /* ---------- the book, built in CSS ---------- */
-  .book-scene{display:flex;flex-direction:column;align-items:center;gap:22px}
-  .book{--bw:clamp(168px,21vw,222px);--bh:calc(var(--bw)*1.5);--spine:24px;
-    position:relative;width:calc(var(--bw) + var(--spine) + 6px);perspective:1500px;flex:0 0 auto}
-  .book-inner{position:relative;width:var(--bw);height:var(--bh);margin-left:var(--spine);
-    transform:rotateY(-15deg) rotateZ(-1.2deg);transform-origin:left center}
-  .book-face{
-    position:absolute;inset:0;
-    background:radial-gradient(120% 90% at 18% 0%,#1f2833 0%,#0c1015 64%);
-    border-radius:1px 4px 4px 1px;
-    box-shadow:0 34px 64px rgba(0,0,0,.6),0 4px 12px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.07);
-    padding:clamp(15px,7%,24px);padding-left:calc(var(--spine) + 8px);
-    display:flex;flex-direction:column;overflow:hidden;
-  }
-  .book-face::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--spine);
-    background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.3) 40%,rgba(255,255,255,.08) 58%,rgba(0,0,0,.34) 100%)}
-  .book-inner::after{content:"";position:absolute;right:-6px;top:5px;bottom:5px;width:6px;
-    background:repeating-linear-gradient(180deg,#e9e6de 0 2px,#c2bcae 2px 3px);border-radius:0 3px 3px 0;transform:skewY(-.8deg)}
-  .book::after{content:"";position:absolute;left:14%;right:-4%;bottom:-18px;height:28px;
-    background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.55),transparent 72%);filter:blur(7px);pointer-events:none}
-  .cover-swatches{display:flex;gap:6px;margin-bottom:auto}
-  .cover-swatches i{display:block;width:calc(var(--bw)*.062);height:calc(var(--bw)*.062);box-shadow:0 2px 4px rgba(0,0,0,.45)}
-  .cover-title{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--on-ink);
-    font-size:calc(var(--bw)*.128);line-height:1.04;letter-spacing:-.01em}
-  .cover-title em{font-style:italic;color:var(--n-work)}
-  .cover-sub{font-size:calc(var(--bw)*.056);line-height:1.35;color:var(--on-ink-dim);margin-top:calc(var(--bw)*.045)}
-  .cover-foot{margin-top:calc(var(--bw)*.07);padding-top:calc(var(--bw)*.05);border-top:1px solid rgba(255,255,255,.16);
-    font-size:calc(var(--bw)*.05);font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink)}
-  .cover-note{font-size:12px;color:var(--on-ink-dim);text-align:center;letter-spacing:.04em}
+  .cover-link:hover .cover{transform:rotateY(-6deg) rotateZ(-.5deg)}
   .wall{display:flex;flex-wrap:wrap;gap:11px;justify-content:center;max-width:420px}
   .note{
     font-family:"Caveat",ui-rounded,cursive;font-weight:600;
-    font-size:18px;line-height:1.24;color:#1b1a14;
-    width:124px;min-height:124px;padding:13px 12px;display:flex;align-items:flex-start;
+    font-size:18px;line-height:1.2;color:#1b1a14;
+    width:96px;min-height:96px;padding:10px 9px;display:flex;align-items:flex-start;
     overflow-wrap:anywhere;hyphens:auto;min-width:0;
     box-shadow:0 10px 20px rgba(0,0,0,.34);
   }
@@ -161,17 +165,18 @@
   .note.n2{background:var(--n-fam);transform:rotate(1.8deg)}
   .note.n3{background:var(--n-soc);transform:rotate(-1.1deg)}
   .note.n4{background:var(--n-dev);transform:rotate(2.6deg)}
-  .note.first{position:relative}
-  .note.first::after{content:"#1";position:absolute;right:9px;bottom:6px;
-    font-family:"Lato",sans-serif;font-size:10px;font-weight:900;letter-spacing:.1em;color:rgba(0,0,0,.42)}
   .wall-cap{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--on-ink-dim);text-align:center}
 
   /* ---------- generic ---------- */
   .section-head{max-width:var(--read)}
-  h2{font-size:clamp(27px,4.1vw,41px);letter-spacing:-.01em;margin-top:14px}
+  h2{font-size:clamp(28px,4.1vw,42px);letter-spacing:-.01em;margin-top:14px}
+  .section-head h2:first-child{margin-top:0}
   .band-deep h2{color:var(--on-ink)}
   .lede{font-size:18px;color:var(--text-dim);margin-top:18px;max-width:var(--read)}
   .band-deep .lede{color:var(--on-ink-dim)}
+  .inline-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:40px}
+  .inline-cta p{font-size:15px;color:var(--text-dim);max-width:46ch}
+  .band-deep .inline-cta p{color:var(--on-ink-dim)}
 
   /* ---------- excerpt ---------- */
   .read-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,4vw,52px);align-items:start;margin-top:40px}
@@ -179,23 +184,35 @@
     padding:clamp(28px,5vw,52px) clamp(22px,5vw,54px)}
   .excerpt .chap{font-family:"Lato",sans-serif;font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--text-dim)}
   .excerpt h3{font-family:"EB Garamond",Georgia,serif;font-size:27px;font-weight:500;margin:14px 0 24px;color:var(--text)}
-  .excerpt p{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.58;margin-bottom:16px;color:var(--text)}
+  .excerpt p{font-family:"EB Garamond",Georgia,serif;font-size:19.5px;line-height:1.58;margin-bottom:16px;color:var(--text)}
   .excerpt .rule-line{font-weight:500;font-size:21px;text-align:center;margin:28px 0;padding:22px 10px;border-block:1px solid var(--rule)}
+  .excerpt .more{font-family:"Lato",sans-serif;font-size:15px;color:var(--text-dim);margin:22px 0 0;padding-top:16px;border-top:1px dashed var(--rule)}
+  @media (min-width:961px){.rules-side{position:sticky;top:32px}}
   .rules-side h3{font-size:17px;font-family:"Lato",sans-serif;font-weight:900;letter-spacing:.02em;margin-bottom:6px}
-  .rules-side p{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.45;padding:16px 0;border-bottom:1px solid var(--rule);color:var(--text)}
+  .rules-side p{font-family:"EB Garamond",Georgia,serif;font-size:19.5px;line-height:1.45;padding:16px 0;border-bottom:1px solid var(--rule);color:var(--text)}
   .rules-side p:first-of-type{border-top:1px solid var(--rule)}
-  .rules-side .src{font-family:"Lato",sans-serif;font-size:13px;color:var(--text-dim);border:0;padding-top:14px}
+  .rules-side p.the-rule{font-size:23px;font-weight:500;line-height:1.35;border-top:3px solid var(--n-work);padding-top:18px}
+  .rules-side p.the-rule+h3+p{border-top:1px solid var(--rule)}
+  .rules-side .src{font-family:"Lato",sans-serif;font-size:13.5px;color:var(--text-dim);border:0;padding-top:14px}
 
+  /* ---------- ache ---------- */
+  .symptoms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);margin-top:44px;border:1px solid var(--rule)}
+  .symptom{background:var(--card);padding:26px 24px}
+  .symptom p{font-size:16px;line-height:1.6}
+  .symptom .when{font-family:"Lato",sans-serif;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dim);display:block;margin-bottom:12px}
+  .study{margin-top:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 26px;align-items:start;
+    background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--n-dev);padding:24px 26px}
+  .study .big{font-family:"Fraunces",Georgia,serif;font-size:46px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+  .study .big small{display:block;font-family:"Lato",sans-serif;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);margin-top:8px}
+  .study p{font-size:16px;line-height:1.6;color:var(--text)}
+  .study .cite{font-size:13px;color:var(--text-dim);margin-top:8px}
+
+  /* ---------- claim ---------- */
   .claim{font-family:"Fraunces",Georgia,serif;font-size:clamp(26px,4vw,40px);line-height:1.25;text-wrap:balance;max-width:24ch;margin:20px 0 0}
   .band-deep .claim em{font-style:italic;color:var(--n-work)}
   .figures{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:34px;border-top:1px solid var(--ink-edge);padding-top:22px}
   .figures div{font-size:14.5px;color:var(--on-ink-dim)}
   .figures b{font-family:"Lato",sans-serif;font-weight:900;color:var(--on-ink);font-variant-numeric:tabular-nums;white-space:nowrap}
-
-  .symptoms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);margin-top:44px;border:1px solid var(--rule)}
-  .symptom{background:var(--card);padding:26px 24px}
-  .symptom p{font-size:16px;line-height:1.6}
-  .symptom .when{font-family:"Lato",sans-serif;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dim);display:block;margin-bottom:12px}
 
   /* ---------- bottle ---------- */
   .bottle{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
@@ -206,29 +223,35 @@
   .beat p{font-size:15.5px;line-height:1.55;color:var(--text-dim)}
   .beat.last{background:var(--ink);border-color:var(--ink)}
   .beat.last .t{color:var(--n-work)}
-  .beat.last .lbl,.beat.last p{color:var(--on-ink-dim)}
+  .beat.last .t s,.beat.last .lbl,.beat.last p{color:var(--on-ink-dim)}
 
   /* ---------- board ---------- */
-  .board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;align-items:start}
-  .col{background:var(--card);border:1px solid var(--rule);padding:20px 18px 22px}
+  .board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;align-items:stretch}
+  .col{background:var(--card);border:1px solid var(--rule);padding:20px 18px 22px;display:flex;flex-direction:column}
+  .col .extra{margin-top:auto!important}
+  @media (min-width:961px){.col-head h3{min-height:3.6em}}
+
   .col-num{display:block;font-size:11px;font-weight:900;letter-spacing:.14em;color:var(--text-dim);margin-bottom:8px}
   .col-head{padding-bottom:12px;border-bottom:3px solid var(--swatch);margin-bottom:16px}
   .col-head h3{font-size:19px;line-height:1.2}
-  .col ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-  .col li{font-size:15px;line-height:1.45;padding-left:16px;position:relative}
-  .col li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--swatch)}
+  .col ol{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:9px}
+  .col li{font-size:15px;line-height:1.45;padding-left:28px;position:relative}
+  .col li b{position:absolute;left:0;top:0;font-size:12px;font-weight:900;color:var(--text-dim);font-variant-numeric:tabular-nums;line-height:1.9}
   .col.p1{--swatch:var(--n-fam)}
   .col.p2{--swatch:var(--n-work)}
   .col.p3{--swatch:var(--n-dev)}
   .col.p4{--swatch:var(--n-soc)}
-  .col .extra{font-size:13.5px;color:var(--text-dim);margin-top:16px;padding-top:14px;border-top:1px dashed var(--rule)}
+  .col .extra{font-size:13.5px;color:var(--text-dim);padding-top:14px;border-top:1px dashed var(--rule)}
+  .appx{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .appx div{border:1px dashed var(--rule);padding:16px 18px;font-size:14.5px;color:var(--text-dim);line-height:1.5}
+  .appx b{display:block;color:var(--text);font-size:15px;margin-bottom:4px}
 
   .diagram{margin:44px 0 0;background:var(--card);border:1px solid var(--rule);padding:26px 22px}
   .diagram-scroll{overflow-x:auto;overscroll-behavior-x:contain}
   .diagram svg{display:block;width:100%;min-width:460px;height:auto;color:var(--text)}
   .diagram figcaption{font-size:13.5px;color:var(--text-dim);margin-top:16px;text-align:center}
 
-  /* ---------- for / not for ---------- */
+  /* ---------- fit ---------- */
   .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
   .fit-col{padding:28px 26px;border:1px solid var(--rule);background:var(--card)}
   .fit-col.no{background:transparent}
@@ -240,44 +263,47 @@
   .fit-col.no li::before{content:"✕";color:#8a4a3f}
 
   /* ---------- author ---------- */
-  .author{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,58px);align-items:start}
-  .author p{margin-top:18px;font-size:17px}
-  .author .first{font-size:18.5px}
-  .logbook{background:var(--card);border:1px solid var(--rule);padding:26px 24px}
-  .logbook h3{font-size:17px;font-family:"Lato",sans-serif;font-weight:900;letter-spacing:.02em}
-  .logbook .rows{display:grid;gap:0;margin-top:16px}
-  .logbook .row{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-top:1px solid var(--rule)}
-  .logbook .row b{font-family:"Fraunces",Georgia,serif;font-size:28px;font-weight:600;color:var(--text);min-width:42px;font-variant-numeric:tabular-nums}
-  .logbook .row span{font-size:15px;color:var(--text-dim);line-height:1.4}
-  .logbook .foot{font-size:14.5px;color:var(--text-dim);margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
-  .cred{margin-top:24px;font-size:15px;color:var(--text-dim)}
+  .author{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
+  .profile{background:var(--card);border:1px solid var(--rule);padding:28px 24px;text-align:center}
+  .profile img{width:132px;height:132px;border-radius:50%;margin:0 auto;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+  .profile .name{font-family:"Fraunces",Georgia,serif;font-size:22px;font-weight:600;margin-top:18px;line-height:1.2}
+  .profile .role{font-size:14.5px;color:var(--text-dim);margin-top:4px}
+  .creds{list-style:none;margin:22px 0 0;padding:0;text-align:left}
+  .creds li{font-size:14.5px;line-height:1.45;color:var(--text-dim);padding:12px 0;border-top:1px solid var(--rule)}
+  .creds b{display:block;color:var(--text);font-size:14.5px}
+  .author .body h2{max-width:22ch}
+  .author .body p{margin-top:18px;font-size:17px;max-width:var(--read)}
+  .author .body p.first{font-size:18.5px;margin-top:24px}
 
-  /* ---------- AI / disclosure ---------- */
-  .split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,60px);align-items:start}
-  .chapter-list{display:grid;gap:14px}
-  .chapter-row{border-top:1px solid var(--ink-edge);padding-top:14px}
-  .chapter-row h3{font-size:16.5px;color:var(--on-ink);font-family:"Lato",sans-serif;font-weight:900}
-  .chapter-row h3 .n{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--n-work);margin-right:10px}
-  .chapter-row p{font-size:14.5px;color:var(--on-ink-dim);margin-top:5px}
+  /* ---------- AI ---------- */
+  .split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start}
+  .split h2{margin-top:14px}
+  .ai-head{font-family:"Lato",sans-serif;font-size:17px;font-weight:900;margin-bottom:6px}
+  .ai-jobs{list-style:none;margin:0;padding:0}
+  .ai-jobs li{padding:14px 0 14px 22px;border-top:1px solid var(--rule);font-size:16px;position:relative}
+  .ai-jobs li::before{content:"";position:absolute;left:0;top:1.3em;width:8px;height:8px;background:var(--n-soc)}
+  .ai-jobs li:last-child{border-bottom:1px solid var(--rule)}
+  .ai-src{font-size:14px;color:var(--text-dim);margin-top:14px}
 
-  /* ---------- signup ---------- */
-  .signup-band{background:var(--ink);color:var(--on-ink)}
-  .signup-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,4vw,54px);align-items:start}
-  .signup{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-  .signup input{
-    flex:1 1 220px;min-width:0;font-family:"Lato",sans-serif;font-size:16px;padding:14px 16px;
-    background:var(--ink-deep);color:var(--on-ink);border:1px solid var(--ink-edge);border-radius:2px;
+  /* ---------- tonight + buy ---------- */
+  .tonight-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4vw,54px);align-items:start;margin-top:40px}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+  .steps li{counter-increment:s;position:relative;padding:16px 0 16px 46px;border-top:1px solid var(--ink-edge)}
+  .steps li:last-child{border-bottom:1px solid var(--ink-edge)}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:14px;font-family:"Fraunces",Georgia,serif;font-size:24px;font-weight:600;color:var(--n-work)}
+  .steps b{display:block;color:var(--on-ink);font-size:16px}
+  .steps span{display:block;font-size:15px;color:var(--on-ink-dim);margin-top:3px;line-height:1.5}
+  .buy-card{background:var(--paper);color:var(--text);padding:28px 26px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;align-items:start}
+  .buy-card img{width:110px;aspect-ratio:2/3;height:auto;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .buy-card h3{font-size:22px}
+  .buy-card p{font-size:15px;color:var(--text-dim);margin-top:10px;line-height:1.5}
+  .buy-card .btn{margin-top:18px;width:100%;white-space:nowrap}
+  @media (min-width:961px) and (max-width:1180px){
+    .buy-card{grid-template-columns:84px minmax(0,1fr);gap:18px;padding:24px 22px}
+    .buy-card img{width:84px}
+    .hero .cta-row .btn{padding-inline:20px}
   }
-  .signup input::placeholder{color:#6f7a87}
-  .signup-msg{margin-top:16px;font-size:15px}
-  .signup-msg.ok{color:var(--n-dev)}
-  .signup-msg.err{color:var(--n-fam)}
-  .signup-note{font-size:13.5px;color:var(--on-ink-dim);margin-top:16px}
-  .sheet{border:1px solid var(--ink-edge);padding:24px 22px;background:var(--ink-2)}
-  .sheet h3{font-size:16px;font-family:"Lato",sans-serif;font-weight:900;color:var(--on-ink);letter-spacing:.02em}
-  .sheet ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:11px}
-  .sheet li{font-size:15px;color:var(--on-ink-dim);padding-left:20px;position:relative;line-height:1.45}
-  .sheet li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--n-work)}
+  .buy-card .small{font-size:13px;margin-top:12px}
 
   footer{background:var(--ink-deep);color:var(--on-ink-dim);border-top:1px solid var(--ink-edge);
     padding-block:34px calc(34px + env(safe-area-inset-bottom,0px));font-size:14px}
@@ -285,116 +311,116 @@
   .foot p{max-width:82ch}
   .foot a{color:var(--on-ink);text-decoration:underline;text-underline-offset:3px}
 
+  /* ---------- sticky buy bar (phones) ---------- */
+  .buybar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;
+    background:rgba(16,20,26,.97);border-top:1px solid var(--ink-edge);
+    padding:10px max(14px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left));
+    align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease}
+  .buybar.on{transform:none}
+  .buybar img{width:34px;aspect-ratio:2/3;height:auto}
+  .buybar p{flex:1;min-width:0;color:var(--on-ink);font-size:13.5px;font-weight:700;line-height:1.25}
+  .buybar p span{display:block;color:var(--on-ink-dim);font-weight:400;font-size:12.5px}
+  .buybar .btn{padding:12px 18px;font-size:14.5px;flex:0 0 auto}
+
   @media (max-width:960px){
-    .hero-grid,.split,.author,.signup-grid,.read-grid{grid-template-columns:1fr}
-    .book-scene{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:26px}
-    .wall{max-width:none;justify-content:flex-start;flex:1 1 260px}
-    .wall-cap,.cover-note{text-align:left;flex-basis:100%}
+    .hero-grid,.split,.author,.read-grid,.tonight-grid{grid-template-columns:1fr}
+    .profile{order:2}
+    .cover-scene{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:28px}
+    .wall{max-width:none;justify-content:flex-start;flex:1 1 220px}
+    .wall-cap{text-align:left;flex-basis:100%}
     .deck,.hero-pull{max-width:none}
+    .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (min-width:561px) and (max-width:960px){
+    .profile{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:28px;text-align:left;align-items:start}
+    .profile img{grid-row:1/span 3;margin:0}
+    .creds{grid-column:2}
+    .read-grid{max-width:720px}
+    .steps{max-width:none;grid-template-columns:1fr 1fr;column-gap:32px}
+    .steps li:nth-last-child(2){border-bottom:1px solid var(--ink-edge)}
   }
   @media (max-width:720px){
-    .bottle,.fit,.symptoms{grid-template-columns:1fr}
-    .board{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .wall{gap:10px}
-    .note{width:calc(50% - 5px);min-height:108px;font-size:17px}
+    .bottle,.fit,.symptoms,.appx{grid-template-columns:1fr}
+    .buybar{display:flex}
+    .study{grid-template-columns:1fr;gap:16px}
   }
   @media (max-width:560px){
-    .cta-row .btn{flex:1 1 100%;text-align:center;padding-block:17px}
-    .signup input,.signup button{flex:1 1 100%}
+    .hero .cta-row .btn{flex:1 1 100%}
+    .inline-cta{gap:12px}
+    .inline-cta .btn{flex:1 1 100%}
     .board{grid-template-columns:1fr}
-    .book{--bw:172px}
-    .book-scene{gap:20px}
+    .cover-scene{justify-content:center}
+    .cover{width:200px}
+    .wall{justify-content:center;gap:9px}
+    .note{width:calc(50% - 5px);min-height:80px;font-size:17px}
+    .wall-cap{text-align:center}
     .figures{gap:10px 24px}
+    .buy-card{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px 16px;padding:22px 18px}
+    .buy-card>div{display:contents}
+    .buy-card img{width:84px;margin:0}
+    .buy-card h3{align-self:center}
+    .buy-card p,.buy-card .btn{grid-column:1/-1}
+    .buy-card .btn{margin-top:4px;white-space:nowrap;padding-inline:16px}
+    .mini-cover{display:block;float:right;width:84px;margin:14px 0 8px 16px}
+    .mini-cover img{width:84px;aspect-ratio:2/3;height:auto;box-shadow:0 10px 24px rgba(0,0,0,.6)}
+    .cover-scene .cover-link{display:none}
   }
-  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
-
 </head>
 <body>
+
 <!-- =================== HERO =================== -->
-<header class="hero">
+<header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
+      <span class="status">Out now in paperback</span>
+      <a class="mini-cover" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/" aria-hidden="true" tabindex="-1"><img src="cover.jpg" width="800" height="1200" alt=""></a>
       <h1>The Night of <span class="count">136</span> Sticky Notes</h1>
-      <p class="hero-pull">A browser with two hundred tabs open, every one of them playing sound.</p>
-      <p class="deck">That was my head at 1:04 AM in a windowless lab: a PhD, a teaching load, an international student's summers spent earning the rent for the rest of the year, two small kids, a company I could not legally start and could not stop thinking about. Two hours and one pad of sticky notes later, my head was empty. This book is the system that kept it that way, including the years I abandoned it.</p>
-      <p class="byline">Nursultan Kabylkas<span>PhD, UC Santa Cruz. Years at AMD. Now teaching, building, and still running an hour in front of a board every morning.</span></p>
+      <p class="subtitle">Empty your head, build a flow, and take back your life with Kaizen planning and AI</p>
+      <p class="promise">One evening to empty your head. One hour a day to keep it that way.</p>
       <div class="cta-row">
-        <a class="btn" data-buy href="#session">Send me the session sheet</a>
+        <a class="btn" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/">Buy the paperback on Amazon <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-ghost" href="#excerpt">Read a page first</a>
       </div>
-      <p class="fineprint"><b>Launching soon.</b> Paperback and Kindle. Four parts, sixteen chapters, three appendices.</p>
+      <p class="meta"><span>Paperback, $14.99</span><span>180 pages</span><span>16 chapters</span></p>
+      <p class="hero-pull">Your head is a browser with two hundred tabs open, every one of them playing sound.</p>
+      <p class="deck">I was a PhD student with a teaching load, a young family, summers spent earning what the scholarship did not cover, and a company I had no legal way to start. One night in a windowless lab I stopped trying to work and wrote down everything in my head, one thought per sticky note. <b>By&nbsp;1:04&nbsp;AM there were 136 of them on the wall, and for the first time in two years my head was quiet.</b> This book is the system I built from those notes, and tested for years after.</p>
     </div>
 
-    <div class="book-scene">
-      <div class="book" role="img" aria-label="The Night of 136 Sticky Notes, paperback, by Nursultan Kabylkas">
-        <div class="book-inner" aria-hidden="true">
-          <div class="book-face">
-            <div class="cover-swatches"><i style="background:var(--n-dev);transform:rotate(-6deg)"></i><i style="background:var(--n-fam);transform:rotate(4deg)"></i><i style="background:var(--n-work);transform:rotate(-3deg)"></i><i style="background:var(--n-soc);transform:rotate(7deg)"></i><i style="background:var(--n-hob);transform:rotate(-5deg)"></i></div>
-            <p class="cover-title">The Night of <em>136</em> Sticky Notes</p>
-            <p class="cover-sub">Empty your head, build a flow, and take back your life with Kaizen planning</p>
-            <p class="cover-foot">Nursultan Kabylkas</p>
-          </div>
+    <div class="cover-scene">
+      <a class="cover-link" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/" aria-label="The Night of 136 Sticky Notes on Amazon">
+        <img class="cover" src="cover.jpg" width="800" height="1200" alt="Cover of The Night of 136 Sticky Notes by Nursultan Kabylkas: a wall of small colored sticky notes above the title">
+      </a>
+      <div>
+        <div class="wall">
+          <div class="note n1">Email the TA about lab 4 grading.</div>
+          <div class="note n3">Teach Hamza to ride a bike.</div>
+          <div class="note n2">Call Mom back this weekend.</div>
+          <div class="note n4">Rerun the failing experiment before Thursday's sync.</div>
         </div>
+        <p class="wall-cap" style="margin-top:16px">4 of the 136, from that night</p>
       </div>
-      <div class="wall">
-        <div class="note n1 first">empty your head</div>
-        <div class="note n3">Email the TA about lab 4 grading.</div>
-        <div class="note n2">Call Mom.</div>
-        <div class="note n4">Rerun the failing experiment before Thursday.</div>
-      </div>
-      <p class="wall-cap">4 of 136, written that night</p>
     </div>
   </div>
 </header>
-
-<!-- =================== EXCERPT, EARLY =================== -->
-<section class="band band-alt" id="excerpt">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Before anything else, read some of it.</h2>
-      <p class="lede">The whole method is one rule. Everything else in the book, the filters, the boards, the bites, the morning hour, is machinery built on top of this one sentence.</p>
-    </div>
-
-    <div class="read-grid">
-      <article class="excerpt">
-        <p class="chap">Chapter 5 &nbsp;·&nbsp; The Brain Dump</p>
-        <h3>The rule</h3>
-        <p>This chapter is the pouring. It is the single highest-return hour I can offer you, it requires no belief and no skill, and by the end of the chapter I am going to ask you to actually do it. Fair warning.</p>
-        <p>The whole method is one rule, and it deserves the solemnity of a commandment:</p>
-        <p class="rule-line">Every thought gets one card. Every card gets one place. Do this until your head is completely empty.</p>
-        <p><em>Every thought:</em> not just tasks. The load in your head is not only <em>submit the report</em>; it is <em>I should call my mother more</em>, <em>maybe the startup idea is stupid</em>, <em>learn Spanish someday</em>. Worries, dreams, guilts, vague intentions, someday-maybes: all of it occupies the same working memory and bills the same energy. If it recurs in your head, it qualifies.</p>
-        <p><em>Until empty:</em> not until tired, not until you have the important stuff. The magic of that night in my cubicle lived entirely in the last twenty minutes, in sticky notes 110 through 136, the strange, half-forgotten cargo at the bottom of the tank.</p>
-      </article>
-
-      <div class="rules-side">
-        <h3>And four of the rules it turns into</h3>
-        <p>What you cannot see, you cannot control.</p>
-        <p>Every Must of yours is someone else's Want.</p>
-        <p>Doubt with all your intelligence while planning. Then act like a fool.</p>
-        <p>Never delete Done. Reread it monthly: statistics, not emotions.</p>
-        <p class="src">Appendix B is the whole set, on one page.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- =================== THE ACHE =================== -->
 <section class="band band-paper">
   <div class="wrap">
     <div class="section-head">
       <h2>You are not disorganized. You are running two hundred background processes.</h2>
-      <p class="lede">Your mind treats every unfinished task as a live circuit and keeps polling them, thousands of times a day, the way a nervous server polls a database. Psychology has a name for this and a Vienna café where it was found: the Zeigarnik effect, which says an unfinished task is remembered about twice as well as a finished one and stays intrusively active until it closes. None of those interruptions do any work. They just spend you.</p>
+      <p class="lede">Your mind keeps checking on every unfinished task, over and over, so that you will not forget it. Each check costs a little energy, and none of them gets anything done.</p>
     </div>
 
     <div class="symptoms">
       <div class="symptom">
         <span class="when">At dinner</span>
-        <p>You are helping with homework and a background process interrupts: <em>the paper, did you ever send that draft to your advisor?</em></p>
+        <p>You are helping your son with his homework and a background process interrupts: <em>the paper, did you ever send that draft to your advisor?</em></p>
       </div>
       <div class="symptom">
         <span class="when">At 3 AM</span>
-        <p>The moment you lie down, the unfinished business begins its roll call. It is the meeting your whole day was designed to avoid.</p>
+        <p>The moment you lie down, every unfinished task lines up for your attention, as if your head had saved them all for this moment.</p>
       </div>
       <div class="symptom">
         <span class="when">At the desk</span>
@@ -402,75 +428,122 @@
       </div>
       <div class="symptom">
         <span class="when">At home</span>
-        <p>You are physically present and mentally still in the lab. You arrive already tired, having spent yourself to zero before doing any actual work.</p>
+        <p>You are home in body and still at work in your head. You end the day tired from worrying, not from the work itself.</p>
       </div>
     </div>
 
-    <p class="lede" style="margin-top:34px">The diagnosis is not a capacity problem. It is a custody problem. The weight you feel is not the weight of your work; it is the overhead of storing your work in an organ that was never designed for storage. Capacity problems are hard, because hours are finite. Custody problems are easy, because paper is cheap.</p>
+    <div class="study">
+      <p class="big">57<small>adults, one sleep lab</small></p>
+      <div>
+        <p>Half of them spent five minutes before bed writing out everything still unfinished. The other half wrote about what they had already done. The to-do group fell asleep about nine minutes faster, and the more they wrote down, the faster they went under. Nothing got done in those five minutes. The tasks were simply written down.</p>
+        <p class="cite">Scullin et al., <i>Journal of Experimental Psychology: General</i>, 2018. Chapter 2 walks through this and the rest of the evidence, including one famous study that later researchers could not confirm.</p>
+      </div>
+    </div>
+
+    <p class="lede" style="margin-top:34px">It is not a capacity problem. It is a storage problem. The weight you feel is not the weight of your work; it is the cost of keeping your work in your head, which was never built for storage. Running out of hours is hard to fix. Storing tasks in the wrong place is easy to fix, because paper is cheap.</p>
   </div>
 </section>
 
-<!-- =================== THE CLAIM =================== -->
-<section class="band band-deep">
+<!-- =================== EXCERPT =================== -->
+<section class="band band-alt" id="excerpt">
   <div class="wrap">
-    <h2 class="sr-only">What happened that night</h2>
-    <span class="eyebrow" aria-hidden="true">What happened that night</span>
-    <p class="claim">I reached into my head, the same head that had been roaring at me for two years, and <em>it was quiet.</em></p>
-    <p class="lede" style="margin-top:26px">Nothing about my life had changed. Every obligation still existed. But all of it was out there on the wall, where I could see it, instead of up in my head, where it could only torment me.</p>
-    <div class="figures">
-      <div><b>136</b> cards, in one two-hour session</div>
-      <div><b>20 to 30%</b> of them thrown out in the first week, after three questions</div>
-      <div><b>1</b> of them still on my desk, done</div>
-    </div>
-  </div>
-</section>
-
-<!-- =================== AUTHOR, REBUILT ON THE FAILURES =================== -->
-<section class="band band-paper">
-  <div class="wrap author">
-    <div>
-      <span class="eyebrow">Who is telling you this</span>
-      <h2 style="margin-top:14px">I have abandoned this system more than once.</h2>
-      <p class="first">Never dramatically, and never because I stopped believing in it. It simply decayed. The logistics got heavy: rewriting cards, migrating the unfinished ones, retagging, re-sorting, until planning itself became a chore to get through before the day could begin. Which is a bitter joke once you notice it, because the system whose entire purpose is to turn obligations into chosen work had itself turned into an obligation.</p>
-      <p>So I would drift off, and my head would refill, and I would be quietly miserable for a few months, and then I would come back, usually after a night that felt uncomfortably like the one in the cubicle. The recoveries are the reason I trust it. A system that only works in your good years is a system nobody has tested.</p>
-      <p>I am an engineer, which mostly means I do not trust a method I have not measured, so I kept logs. This is not a book of research: it has about one citation's worth of theory, Frankl and Zeigarnik, and fourteen chapters of what to do on Tuesday.</p>
-      <p class="cred">PhD, UC Santa Cruz, where the windowless lab in the prologue is a real room. Years at AMD on GPU instruction-set specification, released as open source. Now an assistant professor, and a founder.</p>
+    <div class="section-head">
+      <span class="eyebrow">From the Prologue</span>
+      <h2>1:04 AM, in a lab with no windows.</h2>
+      <p class="lede">The book opens on the night it all started. Here it is in the book's own words, lightly trimmed.</p>
     </div>
 
-    <div class="logbook">
-      <h3>From my own logs</h3>
-      <div class="rows">
-        <div class="row"><b>12+</b><span>meaningful tasks finished on a day built from work I care about, ending with energy to spare</span></div>
-        <div class="row"><b>3</b><span>is heroic on a day built from resented obligations, and I finish it hollow</span></div>
+    <div class="read-grid">
+      <article class="excerpt">
+        <p class="chap">Prologue &nbsp;·&nbsp; 1:04 AM</p>
+        <p>It is 1:04 in the morning and I am sitting in the corner seat of my lab cubicle, in a room that has no windows, somewhere around my fifth cup of coffee for the day, and every surface around me is covered in sticky notes.</p>
+        <p>They are on the monitor bezels. They are on the desk, three layers deep in places. They are on the metal wall of the cubicle, on the filing cabinet, on the side of a whiteboard nobody had erased in a month. One hundred and thirty-six of them. I know the number because I will count them before the night is over, half laughing, half afraid that someone from the night cleaning crew will walk past and see a grown man alone at 1 AM in a paper blizzard of his own making.</p>
+        <p>Each sticky note has one thing written on it. Not an essay. One thing.</p>
+        <div class="ex-notes"><span class="note n1">Email the TA about lab 4 grading.</span><span class="note n4">Rerun the failing experiment before Thursday&#39;s sync.</span><span class="note n3">Teach Hamza to ride a bike.</span><span class="note n2">Call Mom back this weekend.</span><span class="note n1">Figure out whether I can even register a company in the US as an international student.</span><span class="note n3">Read the paper my advisor sent two weeks ago.</span></div>
+        <p>Two hours earlier, none of these were on paper. All of them were in my head. All of them, all at once, all the time.</p>
+        <p class="gap">[…]</p>
+        <p>And then, somewhere past one in the morning, I reached for the next thought and there was nothing there.</p>
+        <p>I did not trust it. My first thought was that I had simply run out of patience rather than out of thoughts, so I stayed in the chair and made myself sit in front of the wall and hunt. Fifteen minutes, deliberately, trying to produce one single thing that was not already up there. Every time something surfaced, my eyes found it within a second or two, written in my own handwriting, sitting on the wall where I had put it. Thought, found, settled. A dozen times in a row, and each time something in my chest dropped a notch. That quarter of an hour turned out to be the important part of the night, and years later it is still the step I refuse to let anyone skip.</p>
+        <p>I want you to sit with that sentence, because it is the whole reason this book exists.</p>
+        <p class="rule-line">I reached into my head, the same head that had been roaring at me for two years, and it was quiet. Empty and calm.</p>
+        <p class="gap">[…]</p>
+        <p>Then I counted them, which took longer than I expected and made me laugh twice. One hundred and thirty-six sticky notes, and a few more that arrived on the walk home, which I wrote down on the back of a receipt because I already could not bear to carry them. That was the size of the load I had been carrying in working memory, every waking hour, for years. No wonder I was exhausted. You would be too.</p>
+        <p class="more">Chapter 5 turns that night into a session you can run yourself: why paper beats an app at the start, the step-by-step routine, why a note must never say “and”, and the fifteen-minute test that tells you that you are done.</p>
+      </article>
+
+      <div class="rules-side">
+        <h3>The rule that night became</h3>
+        <p class="the-rule">Every thought gets one card. Every card gets one place. Write until your head is completely empty.</p>
+        <h3 style="margin-top:30px">And four more from the book</h3>
+        <p>What you cannot see, you cannot control.</p>
+        <p>If you have not formulated your own wants, you will spend your life fulfilling other people's.</p>
+        <p>The system exists to free time, not to fill it.</p>
+        <p>Emotions are emotions; tasks are tasks. When the head gets loud: "Wait. It is all on paper."</p>
+        <p class="src">Appendix B gathers every rule in the book in one place.</p>
       </div>
-      <p class="foot">Same person, same hours, a fourfold difference in throughput, decided entirely by what was flowing through the pipe. That is Chapter 13, and it is the reason Part II is about filtering rather than scheduling.</p>
+    </div>
+
+    <div class="inline-cta">
+      <a class="btn btn-ink" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/">Buy the paperback on Amazon</a>
+      <p>The rest of the book shows what to do with the wall once your head is empty.</p>
     </div>
   </div>
 </section>
 
 <!-- =================== BOTTLE =================== -->
-<section class="band band-alt">
+<section class="band band-paper">
   <div class="wrap">
     <div class="section-head">
-      <h2>Same water. Same hole. Four times the throughput.</h2>
-      <p class="lede">Your life is not a glass to be filled. It is a pipe, and a pipe is judged on flow. Take a full one-liter bottle to the kitchen sink and time it three ways. Nothing about the water or the opening changes. Only the arrangement does. Run it before you give me anything.</p>
+      <span class="eyebrow">Try this before you buy anything</span>
+      <h2>Same water, same bottle. Four times faster.</h2>
+      <p class="lede">Your week works less like a glass you fill and more like a pipe: what counts is how much gets through. Try this at the kitchen sink. Time how long a full one&#8209;liter bottle takes to empty, three ways. The water and the opening never change. Only the arrangement does.</p>
     </div>
     <div class="bottle">
       <div class="beat">
         <p class="t">13<s>s</s></p>
         <p class="lbl">Turned upside down</p>
-        <p>It glugs, fighting the air that must bubble in against the flow. This is the unplanned week: every switch between projects is a bubble forcing its way backward through the neck.</p>
+        <p>It glugs, because air has to bubble in against the water. That is an unplanned week: every switch between projects is another bubble fighting its way back through the neck.</p>
       </div>
       <div class="beat">
         <p class="t">6<s>s</s></p>
         <p class="lbl">Swirled into a vortex</p>
-        <p>Air gets a channel down the middle. Nobody squeezed harder. The flow was organized, and throughput doubled.</p>
+        <p>Air gets a channel down the middle. Nobody squeezed harder. The flow was organized, and it emptied twice as fast.</p>
       </div>
       <div class="beat last">
         <p class="t">3<s>s</s></p>
-        <p class="lbl">A straw through the neck</p>
-        <p>Four times the baseline. Not more effort: an arrangement. That arrangement is what Part III of the book builds, and the numbers stay with you in a way that reading them never quite manages.</p>
+        <p class="lbl">Straw through the neck</p>
+        <p>More than four times faster than the first try. The air got its own way in, so the water never had to fight it.</p>
       </div>
+    </div>
+    <div class="inline-cta">
+      <a class="btn btn-ink" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/">Buy the paperback on Amazon</a>
+      <p>Part III turns this into a planning board where tasks move through one at a time, instead of all fighting for the same narrow exit.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== AUTHOR =================== -->
+<section class="band band-alt">
+  <div class="wrap author">
+    <aside class="profile">
+      <img src="author.jpg" width="320" height="320" alt="Illustrated portrait of Nursultan Kabylkas" loading="lazy">
+      <p class="name">Nursultan Kabylkas</p>
+      <p class="role">Computer engineer and founder</p>
+      <ul class="creds">
+        <li><b>PhD</b>University of California, Santa Cruz</li>
+        <li><b>BSc</b>Rochester Institute of Technology</li>
+        <li><b>AMD</b>GPU instruction-set specifications, released as open source</li>
+        <li><b>Nazarbayev University</b>Former assistant professor; founded a processor verification group whose students designed Kazakhstan's first processor</li>
+        <li><b>Texer.ai and Reasonbase</b>Founder</li>
+      </ul>
+    </aside>
+    <div class="body">
+      <span class="eyebrow">About the author</span>
+      <h2>An engineer who tested this through a PhD, a&nbsp;classroom and a&nbsp;young family.</h2>
+      <p class="first">The lab in the prologue is a real room at UC Santa Cruz, where I did my PhD while teaching, working every summer to pay for the rest of the year, and raising our small children with my wife, Arai.</p>
+      <p>I tested the method the way an engineer tests anything: skeptically, every night, with notes on what worked. Some of it held exactly as promised. Some of it broke under my load, and I rebuilt it.</p>
+      <p>I have also abandoned it more than once. Each time, the planning got heavier until it felt like a chore, I drifted away, and my head filled up again. Each time, I came back the way I started, with a fresh brain dump. The book covers those failures too, because what the system really gives you is not perfection but a way back.</p>
+      <p>This is not a research book. It is one person's tested practice. Where it relies on science, the Notes and Sources list every study, including the ones that turned out weaker than their popular reputation.</p>
     </div>
   </div>
 </section>
@@ -479,94 +552,63 @@
 <section class="band band-paper" id="inside">
   <div class="wrap">
     <div class="section-head">
+      <span class="eyebrow">What is inside</span>
       <h2>Four parts, in the order the method actually runs.</h2>
-      <p class="lede">Get it out of your head. Decide what deserves to stay. Put the survivors through a pipe that moves. Hand the clerical half to a machine.</p>
+      <p class="lede">Get everything out of your head. Throw out what does not deserve your time. Plan the rest on a board that keeps work moving. Then let an AI assistant handle the busywork.</p>
     </div>
 
     <div class="board">
       <div class="col p1">
         <div class="col-head"><span class="col-num">PART I</span><h3>Why your head is the worst place to keep your life</h3></div>
-        <ul>
-          <li>The Night of 136 Sticky Notes</li>
-          <li>Happiness Is a Side Effect of an Organized Life</li>
-          <li>Your Life Is a Pipe, Not a Glass</li>
-          <li>Why Smart People Stall</li>
-        </ul>
+        <ol>
+          <li><b>1</b>The Night of 136 Sticky Notes</li>
+          <li><b>2</b>Happiness Is a Side Effect of a Well&#8209;Organized Life</li>
+          <li><b>3</b>Your Life Is a Pipe, Not a Glass</li>
+          <li><b>4</b>Why Smart People Stall</li>
+        </ol>
         <p class="extra">The real cost of carrying tasks is emotional energy, not missed deadlines.</p>
       </div>
 
       <div class="col p2">
-        <div class="col-head"><span class="col-num">PART II</span><h3>Emptying your head</h3></div>
-        <ul>
-          <li>The Brain Dump</li>
-          <li>Want vs. Must</li>
-          <li>The Mission Filter</li>
-          <li>The Five Areas</li>
-        </ul>
-        <p class="extra">The two-hour protocol, then three filters that decide what is allowed into your life at all.</p>
+        <div class="col-head"><span class="col-num">PART II</span><h3>Emptying your head, and filtering what comes out</h3></div>
+        <ol>
+          <li><b>5</b>The Brain Dump</li>
+          <li><b>6</b>Want vs. Must</li>
+          <li><b>7</b>The Mission Filter</li>
+          <li><b>8</b>The Five Areas</li>
+        </ol>
+        <p class="extra">The two-hour brain dump, then three filters that decide what is allowed into your life at all.</p>
       </div>
 
       <div class="col p3">
         <div class="col-head"><span class="col-num">PART III</span><h3>Building the flow</h3></div>
-        <ul>
-          <li>Kanban Your Life</li>
-          <li>Eating the Elephant</li>
-          <li>The Kaizen Hour and the Monthly Review</li>
-          <li>Habits, Projects, and the 24-Hour Pipe</li>
-          <li>Energy Beats Willpower</li>
-        </ul>
-        <p class="extra">Year board, month board, and one Today column loaded to the day's real width and no wider.</p>
+        <ol>
+          <li><b>9</b>Kanban Your Life</li>
+          <li><b>10</b>Eating the Elephant</li>
+          <li><b>11</b>The Kaizen Hour and the Monthly Review</li>
+          <li><b>12</b>Habits, Projects, and the 24&#8209;Hour Pipe</li>
+          <li><b>13</b>Energy Beats Willpower</li>
+        </ol>
+        <p class="extra">Goals for the year, a plan for the month, and a short list for today that holds only what fits in the day.</p>
       </div>
 
       <div class="col p4">
         <div class="col-head"><span class="col-num">PART IV</span><h3>The AI-powered second brain</h3></div>
-        <ul>
-          <li>Brain Dump Into an AI</li>
-          <li>AI as Your Filter and Butcher</li>
-          <li>Why I Built My Own Assistant</li>
-        </ul>
-        <p class="extra">What a model does well, and the one job that stays human.</p>
+        <ol>
+          <li><b>14</b>Brain Dump Into an AI</li>
+          <li><b>15</b>AI as Your Filter and Butcher</li>
+          <li><b>16</b>Why I Built My Own Assistant</li>
+        </ol>
+        <p class="extra">The same method, with an AI assistant doing the sorting and splitting.</p>
       </div>
     </div>
 
-    <figure class="diagram">
-      <div class="diagram-scroll">
-      <svg viewBox="0 0 560 226" role="img" aria-label="A three column board. Need to do holds many cards, Today holds exactly three under a capacity line, Done keeps the finished ones.">
-        <g font-family="Lato, sans-serif" font-size="13" font-weight="900" letter-spacing="1.6" fill="currentColor">
-          <text x="20" y="18">NEED TO DO</text>
-          <text x="200" y="18">TODAY</text>
-          <text x="380" y="18">DONE</text>
-        </g>
-        <g stroke="currentColor" stroke-opacity=".28" stroke-width="1">
-          <line x1="20" y1="28" x2="180" y2="28"/><line x1="200" y1="28" x2="360" y2="28"/><line x1="380" y1="28" x2="540" y2="28"/>
-        </g>
-        <g>
-          <rect x="20" y="44" width="160" height="24" rx="2" fill="#96b9de"/>
-          <rect x="20" y="76" width="160" height="24" rx="2" fill="#b3cd93"/>
-          <rect x="20" y="108" width="160" height="24" rx="2" fill="#f2a693"/>
-          <rect x="20" y="140" width="160" height="24" rx="2" fill="#c6a9dd"/>
-          <rect x="20" y="172" width="160" height="24" rx="2" fill="#f2ce55"/>
-          <text x="20" y="214" font-family="Lato, sans-serif" font-size="14" fill="currentColor" fill-opacity=".6">and 131 more, all visible</text>
-        </g>
-        <g>
-          <rect x="200" y="44" width="160" height="24" rx="2" fill="#f2ce55"/>
-          <rect x="200" y="76" width="160" height="24" rx="2" fill="#b3cd93"/>
-          <rect x="200" y="108" width="160" height="24" rx="2" fill="#f2a693"/>
-          <line x1="200" y1="146" x2="360" y2="146" stroke="currentColor" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 5"/>
-          <text x="200" y="166" font-family="Lato, sans-serif" font-size="14" fill="currentColor" fill-opacity=".6">the day's real width</text>
-        </g>
-        <g fill-opacity=".45">
-          <rect x="380" y="44" width="160" height="24" rx="2" fill="#96b9de"/>
-          <rect x="380" y="76" width="160" height="24" rx="2" fill="#f2ce55"/>
-          <rect x="380" y="108" width="160" height="24" rx="2" fill="#b3cd93"/>
-        </g>
-        <text x="380" y="166" font-family="Lato, sans-serif" font-size="14" fill="currentColor" fill-opacity=".6">never deleted</text>
-      </svg>
-      </div>
-      <figcaption>Today is the bottleneck of every board you own. One Today column, total, loaded to what the day and the body actually contain.</figcaption>
-    </figure>
+    <div class="appx">
+      <div><b>Appendix A: The 30-Day Quick-Start</b>The whole book as a schedule of short daily sessions, or one long weekend if that is your temperament.</div>
+      <div><b>Appendix B: The Rules</b>Every rule in the book, in one place, to pin above the board.</div>
+      <div><b>Appendix C: Tools</b>From a pad of sticky notes to full automation. The paper kit costs about as much as a lunch.</div>
+    </div>
 
-    <p class="lede" style="margin-top:36px">Plus a 30-day schedule that installs the whole system in short sessions, or in one weekend if that is your temperament. Chapters 5 and 10 end by asking you to put the book down and do the thing, because a planning book you only read is a planning book that failed.</p>
   </div>
 </section>
 
@@ -581,164 +623,116 @@
         <h3>Read this if</h3>
         <ul>
           <li>You are carrying a PhD, a team, a course, a company or a family, and more than one of them at once.</li>
-          <li>Your problem is load, and load has a different fix than effort does.</li>
+          <li>Your problem is not laziness but too many things at once, and trying harder has not fixed it.</li>
           <li>You have tried apps, and the apps became another thing to maintain.</li>
-          <li>You run Kanban at work and have never once pointed any of it at your own life.</li>
+          <li>You run Kanban at work and have never once pointed it at your own life.</li>
         </ul>
       </div>
       <div class="fit-col no">
         <h3>Skip this if</h3>
         <ul>
-          <li>You want Getting Things Done with sticky notes. GTD captures your work; this filters your life, and twenty to thirty percent of your wall will not survive it.</li>
+          <li>You want a system for doing more. This one exists to free time, not to fill it, and its filters will throw out twenty to thirty percent of your list.</li>
           <li>You want a survey of the productivity literature. This is one person's tested system, not a review.</li>
           <li>You are looking for motivation. This book assumes you are already trying too hard.</li>
-          <li>You will not give it one evening. That is the entire ask, and nothing works without it.</li>
+          <li>You will not give it one evening to start. Nothing else works without it.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- =================== AI + DISCLOSURE =================== -->
-<section class="band band-deep">
+<!-- =================== AI =================== -->
+<section class="band band-paper">
   <div class="wrap split">
     <div>
-      <h2>I built the tool this book describes. Here is what that means for you.</h2>
-      <p class="lede">Part IV is three chapters on handing the clerical half of this system to a language model: tagging, splitting, rephrasing, flagging the card that has migrated three months running. I could not find a tool that ran the flow, so I built one for a user base of one, myself. It is called Reasonbase, and Chapter 16 says so.</p>
-      <p class="lede">Chapter 16 also says: no tool installs the system. The stayers were always the people who had once emptied their head all the way to the bottom. Everything that matters here works on sticky notes and costs nothing, and people have built empires on cork boards. In the book's own words, that is exactly why this is a book and not a landing page.</p>
+      <span class="eyebrow">Part IV</span>
+      <h2>The AI part, and the part no AI can do for you.</h2>
+      <p class="lede">I built my own assistant, Reasonbase, because no tool I could find did all four of the jobs listed here. Chapter 16 says so plainly, and it admits something else: a tool alone does not make the method work. The people who kept using it were the ones who had first emptied their head completely. Everything that matters here works with sticky notes and costs next to nothing.</p>
     </div>
-    <div class="chapter-list">
-      <div class="chapter-row">
-        <h3><span class="n">14</span> Brain Dump Into an AI</h3>
-        <p>Voice capture at zero friction, and why the principles survive the change of medium. The book still tells you to start on paper, with your hands.</p>
-      </div>
-      <div class="chapter-row">
-        <h3><span class="n">15</span> AI as Your Filter and Butcher</h3>
-        <p>Classification, splitting elephants, measurable phrasing, monthly statistics. Written so you can run it with any assistant you already pay for.</p>
-      </div>
-      <div class="chapter-row">
-        <h3><span class="n">16</span> Why I Built My Own Assistant</h3>
-        <p>What a tool can amplify and what it cannot substitute for. The filter stays human, because no model knows your mission.</p>
-      </div>
+    <div>
+      <h3 class="ai-head">What an AI assistant can take off your hands</h3>
+      <ul class="ai-jobs">
+        <li>Turns a rambling voice note into separate one&#8209;task notes</li>
+        <li>Sorts them into the five areas of your life</li>
+        <li>Breaks a big goal into small steps you can finish</li>
+        <li>Flags a task pushed to next month three months in a row</li>
+      </ul>
+      <p class="ai-src">Appendix C shows how to set up ChatGPT, Claude or a similar assistant to do all four with one standing prompt.</p>
     </div>
   </div>
 </section>
 
-<!-- =================== SIGNUP, LAST =================== -->
-<section class="band signup-band" id="session">
-  <div class="wrap signup-grid">
-    <div>
-      <span class="eyebrow">You can do the first part tonight</span>
-      <h2>Two hours, one pad of sticky notes, one page of instructions.</h2>
-      <p class="lede">Chapter 5 is a session you can run tonight without reading anything else, so I have put it on one page and I will send it to you. It is the only part of this system that works before you believe any of it. I will also write once, on the day the book is out. No sequence, no funnel, no course.</p>
-      <form class="signup" id="rules-form" novalidate>
-        <label class="sr-only" for="signup-email">Email address</label>
-        <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-        <button class="btn" type="submit" id="signup-submit">Send me the session sheet</button>
-      </form>
-      <p class="signup-msg" id="signup-msg" role="status" aria-live="polite" hidden></p>
-      <p class="signup-note">Then, some evening this week: two protected hours, alone, until you reach for the next thought and find nothing there. What you are after is the night described at the end of the book, when you lie down and there is no meeting, and falling asleep is just falling asleep.</p>
+<!-- =================== TONIGHT + BUY =================== -->
+<section class="band band-deep" id="buy">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">You can start tonight</span>
+      <h2>Two hours, 150 sticky notes, no belief required.</h2>
+      <p class="lede">Here is the shape of the first evening. Chapter 5 has the full session step by step, with the common mistakes covered, and the other fifteen chapters turn the wall into a system that keeps your head empty.</p>
     </div>
 
-    <div class="sheet">
-      <h3>What is on the sheet</h3>
-      <ul>
-        <li>What to buy, and why at least 150 notes.</li>
-        <li>How to set the stage, and why the presence of one other person turns writing into performance.</li>
-        <li>What counts as a thought. Not only tasks.</li>
-        <li>Why a formulated sentence beats a keyword, and the one word on a card that jams everything after it.</li>
-        <li>The fifteen-minute test that ends the session, and what it feels like when it lands.</li>
-      </ul>
+    <div class="tonight-grid">
+      <ol class="steps">
+        <li><b>Set the stage</b><span>Two protected hours, alone. At least 150 sticky notes, a fast pen, and a wall you can leave covered for a few days.</span></li>
+        <li><b>Open the tap</b><span>One thought per note, the loudest first. Tasks, worries, dreams, guilts. Do not sort, do not judge.</span></li>
+        <li><b>Ride the waves</b><span>The first lull is not the end. Walk your life room by room until you reach for the next thought and find nothing there.</span></li>
+        <li><b>Run the fifteen-minute test</b><span>Sit in front of the wall and try to think of one thing that is not on it. Each time, your eyes find it already there, and something in your chest settles a notch.</span></li>
+      </ol>
+
+      <div class="buy-card">
+        <img src="cover.jpg" width="800" height="1200" alt="" loading="lazy">
+        <div>
+          <h3>The Night of 136 Sticky Notes</h3>
+          <p>Paperback, 180 pages, $14.99. The full method: the brain dump, three filters for what to keep, the planning boards, a daily planning hour, the monthly review, a 30&#8209;day quick-start and the AI chapters.</p>
+          <a class="btn" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/">Buy the paperback on Amazon <span class="arr" aria-hidden="true">→</span></a>
+          <p class="small">Ships from Amazon. Start the same evening it arrives.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap foot">
-    <p>© 2026 Nursultan Kabylkas. The spark for this method was a seminar on Kaizen planning by Margulan Seissembai, credited properly in the front matter of the book. Kaizen, Kanban and Ikigai are the heritage of a great many people; what is mine here is the testing. The author's software is at <a href="https://reasonbase.io">reasonbase.io</a>, and the book works entirely without it.</p>
+    <p>Already read it? An honest <a href="https://www.amazon.com/review/create-review?asin=B0HVZLJGW8">review on Amazon</a> helps the next overloaded reader find it. And if you fill a wall of your own, I would genuinely love to hear about it: reach me through <a href="https://reasonbase.io">reasonbase.io</a>.</p>
+    <p>© 2026 <a href="../new/">Nursultan Kabylkas</a>. Edited by Arailym Bagauova. The spark for this method was a seminar on Kaizen planning by Margulan Seisembay, credited properly at the front of the book. Kaizen and Kanban are the heritage of a great many people.</p>
     <p>This book describes one person's experience. It is not medical or psychological advice. If you are struggling with anxiety, insomnia or burnout, please talk to a qualified professional.</p>
   </div>
 </footer>
 
+<div class="buybar" id="buybar" aria-hidden="true">
+  <img src="cover.jpg" width="800" height="1200" alt="">
+  <p>The Night of 136 Sticky Notes<span>Paperback, $14.99</span></p>
+  <a class="btn" data-buy href="https://www.amazon.com/dp/B0HVZLJGW8/" tabindex="-1">Buy on Amazon</a>
+</div>
+
 <script>
-  /* ---------------------------------------------------------------
-     SET THESE TWO BEFORE THE PAGE GOES LIVE
-     1. FORM_ENDPOINT: REQUIRED. Your form handler (Formspree, Buttondown,
-        ConvertKit, anything that accepts a JSON POST with {email}).
-        Until this is set, the form cannot collect anything. The artifact
-        storage fallback below only works for signed-in viewers with edit
-        rights, so it is for your own testing, not for public visitors.
-     2. AMAZON_URL: paste the Amazon link on launch day. Every
-        "Send me the session sheet" button becomes "Buy on Amazon".
-  --------------------------------------------------------------- */
-  const FORM_ENDPOINT = "";
-  const AMAZON_URL = "";
+  /* Amazon link lives in one place: change AMAZON_URL and every buy link follows. */
+  var AMAZON_URL = "https://www.amazon.com/dp/B0HVZLJGW8/";
+  document.querySelectorAll("[data-buy]").forEach(function (a) {
+    a.href = AMAZON_URL;
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
 
-  if (AMAZON_URL) {
-    document.querySelectorAll("[data-buy]").forEach(function (el) {
-      el.href = AMAZON_URL;
-      el.textContent = "Buy on Amazon";
-    });
-    document.querySelectorAll(".fineprint b").forEach(function (b) { b.textContent = "Out now."; });
-  }
-
+  /* Phone buy bar: shows once the hero's own button has scrolled away,
+     hides again at the final buy section so the page never shows two at once. */
   (function () {
-    var form = document.getElementById("rules-form");
-    var msg = document.getElementById("signup-msg");
-    var btn = document.getElementById("signup-submit");
-    if (!form || !msg || !btn) return;
-
-    if (!FORM_ENDPOINT) {
-      console.warn("Landing page: FORM_ENDPOINT is empty, so the signup form cannot collect addresses. Set it in the inline script.");
+    var bar = document.getElementById("buybar");
+    var hero = document.querySelector(".hero .cta-row");
+    var end = document.getElementById("buy");
+    if (!bar || !hero || !end || !("IntersectionObserver" in window)) return;
+    var heroGone = false, endSeen = false;
+    function set() {
+      var on = heroGone && !endSeen;
+      bar.classList.toggle("on", on);
+      bar.setAttribute("aria-hidden", on ? "false" : "true");
+      bar.querySelector("a").tabIndex = on ? 0 : -1;
     }
-
-    function say(text, ok) {
-      msg.textContent = text;
-      msg.className = "signup-msg " + (ok ? "ok" : "err");
-      msg.hidden = false;
-    }
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var email = document.getElementById("signup-email").value.trim();
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-        say("That does not look like an email address. Try again.", false);
-        return;
-      }
-      btn.disabled = true;
-      btn.textContent = "Sending";
-
-      var send;
-      if (FORM_ENDPOINT) {
-        send = fetch(FORM_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ email: email })
-        }).then(function (res) { if (!res.ok) throw new Error("rejected"); });
-      } else if (window.claude && window.claude.use) {
-        // use() can sit unresolved for ~10s when no viewer answers; fail faster than that
-        var resolveDb = Promise.race([
-          window.claude.use("db"),
-          new Promise(function (r) { setTimeout(function () { r(null); }, 4000); })
-        ]);
-        send = resolveDb.then(function (db) {
-          if (!db) throw new Error("no store");
-          var id = "e" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
-          return db.doc("signups/" + id).set({ email: email, at: new Date().toISOString() });
-        });
-      } else {
-        send = Promise.reject(new Error("not configured"));
-      }
-
-      send.then(function () {
-        form.hidden = true;
-        say("Got it. The session sheet is on its way, and I will write once more on the day the book is out.", true);
-      }).catch(function () {
-        btn.disabled = false;
-        btn.textContent = "Send me the session sheet";
-        say("That did not go through. Reach me through reasonbase.io and I will send the sheet myself.", false);
-      });
-    });
+    new IntersectionObserver(function (e) {
+      heroGone = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; set();
+    }).observe(hero);
+    new IntersectionObserver(function (e) { endSeen = e[0].isIntersecting || e[0].boundingClientRect.top < 0; set(); }, { rootMargin: "0px 0px -30% 0px" }).observe(end);
   })();
 </script>
 </body>

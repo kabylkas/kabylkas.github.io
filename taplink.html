@@ -5,16 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Links</title>
     <link rel="shortcut icon" href="./mdv101_bootcamp/favicon-chip.ico">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
     <style>
         body {
             background-color: #1e1e2e;
             color: #f0f0f0;
-            font-family: Arial, sans-serif;
+            font-family: "Lato", Arial, sans-serif;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            height: 100vh;
+            height: auto;
+            min-height: 100vh;
+            min-height: 100dvh;
+            padding: 40px 0;
+            box-sizing: border-box;
             margin: 0;
         }
 
@@ -23,50 +29,50 @@
             height: 150px;
             border-radius: 50%;
             border: 3px solid #3f3f5f;
-            margin-bottom: 20px;
+            margin-bottom: 12px;
+        }
+
+        .name {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0 0 22px;
         }
 
         .link-buttons {
             display: flex;
             flex-direction: column;
             gap: 15px;
-            width: 80%;
-            max-width: 400px;
+            width: min(400px, 100% - 40px);
         }
 
         .link-button {
             text-decoration: none;
             color: #ffffff;
             background-color: #3e3e5e;
-            padding: 15px;
+            padding: 14px 16px;
+            min-height: 52px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
             border-radius: 8px;
             text-align: center;
             font-size: 16px;
             transition: background-color 0.3s ease, transform 0.2s ease;
         }
 
-        .link-button:hover {
-            background-color: #52527e;
-            transform: scale(1.05);
+        @media (hover: hover) {
+            .link-button:hover {
+                background-color: #52527e;
+                transform: scale(1.05);
+            }
         }
 
         .link-button:active {
             background-color: #2f2f4f;
         }
 
-        .link-button.featured {
-            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
-            color: #ffffff;
-            font-size: 16px;
-            box-shadow: 0 0 18px rgba(255, 107, 107, 0.6);
-            animation: pulse 1.8s infinite;
-        }
-
-        .link-button.featured:hover {
-            background: linear-gradient(135deg, #ff8e53, #ff6b6b);
-        }
-
-        .link-button.featured .badge {
+        .link-button .badge {
             display: block;
             font-size: 13px;
             font-weight: normal;
@@ -74,22 +80,22 @@
             opacity: 0.95;
         }
 
-        @keyframes pulse {
-            0%   { box-shadow: 0 0 12px rgba(255, 107, 107, 0.5); }
-            50%  { box-shadow: 0 0 24px rgba(255, 107, 107, 0.9); }
-            100% { box-shadow: 0 0 12px rgba(255, 107, 107, 0.5); }
+        @media (max-width: 380px) {
+            .link-button { font-size: 15px; padding: 14px 12px; }
         }
     </style>
 </head>
 <body>
 
-    <img src="./mdv101/assets/images/instructor.png" alt="Your Profile Photo" class="profile-photo">
+    <img src="./mdv101/assets/images/instructor.png" alt="Nursultan Kabylkas" class="profile-photo">
+    <h1 class="name">Nursultan Kabylkas</h1>
 
     <div class="link-buttons">
-        <a href="https://kabylkas.github.io/mdv101_bootcamp/" class="link-button featured">🚀 MDV101 Bootcamp: Build Your Own CPU<span class="badge">Registration online now!</span></a>
-        <a href="https://texer.ai" class="link-button">TEXER.AI</a>
+        <a href="https://kabylkas.github.io/136stickynotes/" class="link-button">📘 My Book: The Night of 136 Sticky Notes</a>
+        <a href="https://chipdesignbootcamp.app" class="link-button">🚀 Chip Design Bootcamp</a>
+        <a href="https://texer.ai" class="link-button">Texer, Inc.</a>
         <a href="https://www.youtube.com/playlist?list=PLQARMI7sZ0x4_oBieClgkvBYOTE4ulVki" class="link-button">PhD Talks Podcast</a>
-        <a href="https://kabylkas.github.io" class="link-button">Personal Webpage</a>
+        <a href="https://kabylkas.github.io/new/" class="link-button">Personal Webpage</a>
     </div>
 
 </body>
